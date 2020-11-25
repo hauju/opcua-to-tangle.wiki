@@ -15,7 +15,7 @@ The idea of the project is to create a connectivity solution to combine the adva
 
 The following picture shows the actual layout. The OPC UA Sensors Server is exemplary and can theoretically be replaced with any OPC UA Server. It provides nodes to which the gateway can connect. The value of the variable changes every 20 seconds.
 
-![layout](./img/layout.png)
+![layout](https://user-images.githubusercontent.com/23400160/100256928-a3a9df80-2f45-11eb-8f3e-e2cbc3e34885.png)
 
 The OPC UA Streams Gateway collects data and publishes them on the tangle. It consists of an OPC UA server and a client. The client connects to another OPC UA Server (in this case the Sensors Server) and subscribe some nodes. The gateway open a channel on the IOTA tangle and publish the data. The OPC UA Server of the gateway expose the channel address as node for later use. Actual the channel address must be exchanged manually.
 
@@ -25,7 +25,7 @@ The OPC UA Streams Subscriber connect to a channel and fetch the latest data val
 
 The following picture shows the structure of the original idea and show some improvements for the next version. OPC UA provides a Pub/Sub Model for Applications. This could further simplify the data exchange between PLC and gateway or used for a second gateway solution. Another idea is to automate the channel exchange between gateway and subscriber via OPC UA.
 
-![thoughts](./img/thoughts.png)
+![thoughts](https://user-images.githubusercontent.com/23400160/100256905-9ee52b80-2f45-11eb-8417-a6ca013b8bc9.png)
 
 # Getting started
 
